@@ -38,6 +38,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: httpyac
+  visiblename: httpyac
+  version: 6.16.7
+  origversion: null
+  status: newest
+  summary: Command Line Interface for *.http and *.rest files. Connect with http, gRPC, WebSocket and MQTT
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: httpyac
   visiblename: httpyac
