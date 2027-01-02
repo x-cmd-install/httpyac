@@ -7,7 +7,7 @@ about:
   latestVersion: "6.16.7"
   latestRelease: "6.16.7"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:47:59Z
+  collectedAt: 2027-01-02T06:03:39Z
 timeline:
   created: 2021-01-06
   lastCommit: 2026-03-04
@@ -17,7 +17,7 @@ timeline:
 popularity:
   star: 903
   watcher: 5
-  fork: 73
+  fork: 74
   release: 166
   contributor: 18
   pullRequest: 578
@@ -29,7 +29,7 @@ language:
 totalBytes: 719350
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 1
@@ -37,55 +37,55 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 2
-    closedIssue: 0
-    openIssue: 5
+    closedIssue: 1
+    openIssue: 4
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 2
-    closedIssue: 0
-    openIssue: 5
+    closedIssue: 1
+    openIssue: 4
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 5
-    closedIssue: 1
-    openIssue: 7
+    closedIssue: 2
+    openIssue: 6
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 1
     openPR: 6
-    closedIssue: 3
-    openIssue: 17
+    closedIssue: 4
+    openIssue: 16
     commit: 0
   last720d:
-    since: 2025-01-11
-    release: 2
+    since: 2025-01-12
+    release: 1
     mergedPR: 8
     openPR: 10
-    closedIssue: 14
-    openIssue: 54
-    commit: 13
+    closedIssue: 15
+    openIssue: 53
+    commit: 12
 total:
   release: 166
   mergedPR: 375
   openPR: 12
-  closedIssue: 261
-  openIssue: 77
+  closedIssue: 262
+  openIssue: 76
   commit: 1625
 ---
 path: /home/runner/.x-repo/github.com/anweber/httpyac
-collectedAt: 2027-01-01T06:48:01Z
+collectedAt: 2027-01-02T06:03:41Z
 loc:
   TypeScript:
     code: 20293
